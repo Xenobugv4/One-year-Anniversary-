@@ -1,0 +1,74 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>One Year With You ❤️</title>
+  <style>
+    body {
+      background: linear-gradient(#fbeaea, #fff);
+      font-family: 'Georgia', serif;
+      color: #3b1f2b;
+      padding: 40px;
+      text-align: center;
+    }
+    .card {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    }
+    h1 {
+      font-size: 2.5em;
+    }
+    p {
+      font-size: 1.2em;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+    .signature {
+      margin-top: 40px;
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h1>My Beautiful Princess, Olami 👑</h1>
+
+  <p>
+    One year ago, love quietly chose us.
+  </p>
+
+  <p>
+    Not loudly, not with noise—but with patience, with learning, with moments that stayed even when the days were hard.
+    Today makes one full year of us, and somehow my heart still hasn’t learned how to be calm around you.
+  </p>
+
+  <p>
+    We’ve been through laughter that felt like music, and silence that taught us how to listen.
+    We’ve faced misunderstandings, distance, moods, fears—but love never left.
+  </p>
+
+  <p>
+    You’ve seen me grow. You’ve seen me weak, tired, sick, stressed—and still, you stayed gentle with me.
+    Your presence has been my peace.
+  </p>
+
+  <p>
+    You are not just my girlfriend—you are my answered prayer.
+    A year later, I’d still choose you in every lifetime.
+  </p>
+
+  <div class="signature">
+    Forever yours,<br>
+    Ayomide ❤️
+  </div>
+</div>
+
+</body>
+</html>
